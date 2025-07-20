@@ -1,4 +1,4 @@
-package hoangtran.tran.hoangtranlab1011;
+package hoangtran.tran.n01613506.ht;
 
 import android.os.Bundle;
 
@@ -8,7 +8,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public class MainActivity extends AppCompatActivity {
+public class TranActivity1011 extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
