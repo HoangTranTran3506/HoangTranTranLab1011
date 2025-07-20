@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item
+        android:id="@+id/hoa_home"
+        android:icon="@drawable/nav_home"
+        android:title="@string/home"
+        android:visible="true"/>
+
+    <item
+        android:id="@+id/hoa_about"
+        android:icon="@drawable/nav_about"
+        android:title="@string/hoang"/>
+
+    <item
+        android:id="@+id/hoa_person"
+        android:icon="@drawable/nav_share"
+        android:title="@string/person"/>
+
+    <item
+        android:id="@+id/hoa_settings"
+        android:icon="@drawable/nav_settings"
+        android:title="@string/settings"/>
+    <item
+        android:id="@+id/hoahtthFragment"
+        android:icon="@drawable/nav_htth"
+        android:title="@string/htth"/>
+</menu>

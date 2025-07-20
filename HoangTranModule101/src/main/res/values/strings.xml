@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">HoangTranLab1011</string>
+    <string name="home">home</string>
+    <string name="hoang">hoang</string>
+    <string name="person">person</string>
+    <string name="settings">settings</string>
+    <string name="htth">htth</string>
+
 </resources>
