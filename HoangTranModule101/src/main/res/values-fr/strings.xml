@@ -1,0 +1,100 @@
+<!-- Hoang Tran Tran - N01613506 -->
+<resources>
+    <string name="app_name">HoangTranLab10</string>
+    <string name="app_logo">logo de lapplication</string>
+    <string name="myID">N01613506</string>
+
+    <string-array name="images_array">
+        <item>Sélectionnez une image</item>
+        <item>Toronto</item>
+        <item>Vancouver</item>
+        <item>Montreal</item>
+        <item>Ottawa</item>
+    </string-array>
+
+    <string-array name="image_urls_array">
+        <item>https://images3.alphacoders.com/831/831740.jpg</item>
+        <item>https://frontier-canada.co.uk/wp-content/uploads/2018/09/vancouver-aerial-sunset-holidays1920x1080.jpg</item>
+        <item>https://flyeia.com/wp-content/uploads/Montreal.jpg</item>
+        <item>https://static.independent.co.uk/s3fs-public/thumbnails/image/2016/09/15/14/panoramic-view-of-downtown-ottawa-with-parliament-hill-016-credit-ottawa-tourism.jpg</item>
+    </string-array>
+
+    <string name="celsius">Celsius</string>
+    <string name="fahrenheit">Fahrenheit</string>
+    <string name="temperature">"Température: "</string>
+    <string name="lon">"Lon: "</string>
+    <string name="latitude">"Lat: "</string>
+    <string name="country">"Pays: "</string>
+    <string name="humidity">"Humidité: "</string>
+    <string name="city">"Ville: "</string>
+    <string name="description">"Desc: "</string>
+
+    <string name="latitude1">Lat: %1$.4f</string>
+    <string name="lon2">Lon: %1$.4f</string>
+    <string name="country1">Country: %1$s</string>
+    <string name="humidity1">Humidité: %1$d %2$s</string>
+    <string name="temperature1">Température: %1$.2f°C</string>
+    <string name="description1">Desc: %1$s</string>
+    <string name="percentage">%</string>
+    <string name="name_id">Hoang Tran Tran - N01613506</string>
+    <string name="download_image">Télécharger limage</string>
+    <string name="todo">TODO</string>
+    <string-array name="city_names">
+        <item>Sélectionnez la ville</item>
+        <item>Toronto</item>
+        <item>New York</item>
+        <item>London</item>
+        <item>Tokyo</item>
+        <item>Sydney</item>
+    </string-array>
+    <string-array name="video_descriptions">
+        <item>Tuong Tu</item>
+        <item>Tiny Love</item>
+        <item>Not Happy Song</item>
+    </string-array>
+
+    <string-array name="video_urls">
+        <item>https://youtu.be/Ss56EcAp8JU?list=RDSs56EcAp8JU</item>
+        <item>https://youtu.be/Z7tiB0xMrZg?list=RDSs56EcAp8JU</item>
+        <item>https://youtu.be/EvPEeSBfB3E?list=RDSs56EcAp8JU</item>
+    </string-array>
+    <string name="selected_city">Ville: %1$s</string>
+    <string name="please_select_a_valid_city">Veuillez sélectionner une ville valide.</string>
+    <string name="no_city_selected">Aucune ville sélectionnée</string>
+    <string name="link">https://api.openweathermap.org/data/2.5/weather?lat=</string>
+    <string name="API_KEY">960dbaa936b146851ab9006e2fbf9dda</string>
+    <string name="lon1"><![CDATA[&lon=]]></string>
+    <string name="appid"><![CDATA[&appid=]]></string>
+    <string name="units"><![CDATA[&units=]]></string>
+    <string name="error_parsing_data">Erreur lors de lanalyse des données</string>
+    <string name="temperature_1f_s">Temperature: %.1f %s</string>
+    <string name="error_parsing_weather_data">Erreur lors de lanalyse des données météorologiques</string>
+    <string name="error_downloading_image">"Erreur lors du téléchargement de limage: "</string>
+    <string name="please_select_a_valid_image">Veuillez sélectionner une image valide.</string>
+    <string name="select_image">Sélectionnez une image</string>
+    <string name="error">"Erreur: "</string>
+    <string name="celsius1">métrique</string>
+    <string name="fahrenheit1">impérial</string>
+    <string name="coord">coord</string>
+    <string name="sys">sys</string>
+    <string name="main">main</string>
+    <string name="weather">weather</string>
+    <string name="lat1">lat</string>
+    <string name="lon3">lon</string>
+    <string name="country2">pays</string>
+    <string name="humidity2">humidity</string>
+    <string name="temp">temp</string>
+    <string name="c">°C</string>
+    <string name="f">℉</string>
+    <string name="location">EMPLACEMENT</string>
+    <string name="video_title">Titre de la vidéo</string>
+    <string name="h_tran">H.Tran</string>
+    <string name="Tran">Tran</string>
+    <string name="N01613506">N01613506</string>
+    <string name="htt">HTT</string>
+    <string name="HTTH">HTTH</string>
+    <string name="full_name">Hoang Tran Tran</string>
+    <string name="location1">"Location: "</string>
+    <string name="comma">", "</string>
+    <string name="package1">package:</string>
+</resources>
