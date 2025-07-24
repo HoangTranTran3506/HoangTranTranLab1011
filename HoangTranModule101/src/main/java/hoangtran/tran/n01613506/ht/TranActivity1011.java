@@ -1,17 +1,12 @@
 package hoangtran.tran.n01613506.ht;
 
-import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
-import android.view.Menu;
-import android.view.MenuItem;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.splashscreen.SplashScreen;
 import androidx.fragment.app.Fragment;
-import androidx.fragment.app.FragmentTransaction;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import androidx.appcompat.widget.Toolbar;
@@ -22,12 +17,11 @@ public class TranActivity1011 extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         // Install splash screen before super.onCreate()
         SplashScreen splashScreen = SplashScreen.installSplashScreen(this);
+        splashScreen.setKeepOnScreenCondition(() -> true);
 
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // Keep splash screen visible while we load the app
-        splashScreen.setKeepOnScreenCondition(() -> true);
 
         // Initialize UI components
         Toolbar toolbar = findViewById(R.id.hoa_toolbar);
@@ -59,11 +53,11 @@ public class TranActivity1011 extends AppCompatActivity {
                     selectedFragment = new Tr2anFragment();
                 }
                 else if (item.getItemId() == R.id.hoa_person) {
-                    selectedFragment = new N01613506Fragment();
+                    selectedFragment = new N01313506Fragment();
                 } else if (item.getItemId() == R.id.hoa_settings) {
                     selectedFragment = new ht4tFragment();
                 } else if (item.getItemId() == R.id.hoahtthFragment) {
-                    selectedFragment = new HTTHFragment();
+                    selectedFragment = new HTNJFragment();
                 }
 
                 if (selectedFragment != null) {
