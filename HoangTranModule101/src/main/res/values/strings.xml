@@ -84,6 +84,7 @@
     <string name="country2">country</string>
     <string name="humidity2">humidity</string>
     <string name="temp">temp</string>
+    <string name="description2">description</string>
     <string name="c">°C</string>
     <string name="f">℉</string>
     <string name="location">LOCATION</string>
@@ -92,8 +93,10 @@
     <string name="Tran">Tran</string>
     <string name="N01613506">N01613506</string>
     <string name="htt">HTT</string>
+    <string name="HTTH">HTTH</string>
     <string name="full_name">Hoang Tran Tran</string>
     <string name="location1">"Location: "</string>
     <string name="comma">", "</string>
     <string name="package1">package:</string>
+
 </resources>

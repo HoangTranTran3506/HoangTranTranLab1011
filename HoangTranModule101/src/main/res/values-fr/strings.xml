@@ -28,7 +28,7 @@
     <string name="humidity">"Humidité: "</string>
     <string name="city">"Ville: "</string>
     <string name="description">"Desc: "</string>
-
+    <string name="description2">"description: "</string>
     <string name="latitude1">Lat: %1$.4f</string>
     <string name="lon2">Lon: %1$.4f</string>
     <string name="country1">Country: %1$s</string>
