@@ -4,25 +4,25 @@
     <item
         android:id="@+id/hoa_home"
         android:icon="@drawable/nav_home"
-        android:title="@string/home"
+        android:title="@string/h_tran"
         android:visible="true"/>
 
     <item
         android:id="@+id/hoa_about"
         android:icon="@drawable/nav_about"
-        android:title="@string/hoang"/>
+        android:title="@string/Tran"/>
 
     <item
         android:id="@+id/hoa_person"
         android:icon="@drawable/nav_share"
-        android:title="@string/person"/>
+        android:title="@string/N01613506"/>
 
     <item
         android:id="@+id/hoa_settings"
         android:icon="@drawable/nav_settings"
-        android:title="@string/settings"/>
+        android:title="@string/htt"/>
     <item
         android:id="@+id/hoahtthFragment"
         android:icon="@drawable/nav_htth"
-        android:title="@string/htth"/>
+        android:title="@string/HTTH"/>
 </menu>
