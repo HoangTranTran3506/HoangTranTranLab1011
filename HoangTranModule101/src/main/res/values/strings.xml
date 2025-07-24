@@ -12,7 +12,6 @@
     </string-array>
 
     <string-array name="image_urls_array">
-        <item></item>
         <item>https://images3.alphacoders.com/831/831740.jpg</item>
         <item>https://frontier-canada.co.uk/wp-content/uploads/2018/09/vancouver-aerial-sunset-holidays1920x1080.jpg</item>
         <item>https://flyeia.com/wp-content/uploads/Montreal.jpg</item>
@@ -36,10 +35,11 @@
     <string name="temperature1">Temperature: %1$.2f°C</string>
     <string name="description1">Desc: %1$s</string>
     <string name="percentage">%</string>
-    <string name="name_id">Chi Phuc Nguyen N01651670</string>
+    <string name="name_id">Hoang Tran Tran - N01613506</string>
     <string name="download_image">Download Image</string>
     <string name="todo">TODO</string>
     <string-array name="city_names">
+        <item>Select City</item>
         <item>Toronto</item>
         <item>New York</item>
         <item>London</item>
@@ -47,20 +47,21 @@
         <item>Sydney</item>
     </string-array>
     <string-array name="video_descriptions">
-        <item>Murder Drones Episode 1</item>
-        <item>Murder Drones Episode 6</item>
-        <item>Murder Drones Episode 8</item>
+        <item>Tuong Tu</item>
+        <item>Tiny Love</item>
+        <item>Not Happy Song</item>
     </string-array>
 
     <string-array name="video_urls">
-        <item>https://www.youtube.com/embed/mImFz8mkaHo</item>
-        <item>https://www.youtube.com/embed/U7i6fi3z9Nk</item>
-        <item>https://www.youtube.com/embed/caR9ouipm8o</item>
+        <item>https://youtu.be/Ss56EcAp8JU?list=RDSs56EcAp8JU</item>
+        <item>https://youtu.be/Z7tiB0xMrZg?list=RDSs56EcAp8JU</item>
+        <item>https://youtu.be/EvPEeSBfB3E?list=RDSs56EcAp8JU</item>
     </string-array>
     <string name="selected_city">City: %1$s</string>
     <string name="please_select_a_valid_city">Please select a valid city.</string>
     <string name="no_city_selected">No City Selected</string>
     <string name="link">https://api.openweathermap.org/data/2.5/weather?lat=</string>
+    <string name="API_KEY">960dbaa936b146851ab9006e2fbf9dda</string>
     <string name="lon1"><![CDATA[&lon=]]></string>
     <string name="appid"><![CDATA[&appid=]]></string>
     <string name="units"><![CDATA[&units=]]></string>
