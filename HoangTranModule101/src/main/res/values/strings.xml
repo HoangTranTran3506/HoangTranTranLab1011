@@ -1,9 +1,134 @@
 <resources>
-    <string name="app_name">HoangTranLab1011</string>
-    <string name="home">home</string>
-    <string name="hoang">hoang</string>
-    <string name="person">person</string>
-    <string name="settings">settings</string>
-    <string name="htth">htth</string>
+    <string name="app_name">HoangTranLab10</string>
+    <string name="app_logo">app logo</string>
+    <string name="myID">N01613506</string>
 
+    <string-array name="images_array">
+        <item>Select Image</item>
+        <item>Toronto</item>
+        <item>Vancouver</item>
+        <item>Montreal</item>
+        <item>Ottawa</item>
+    </string-array>
+
+    <string-array name="image_urls_array">
+        <item></item>
+        <item>https://images3.alphacoders.com/831/831740.jpg</item>
+        <item>https://frontier-canada.co.uk/wp-content/uploads/2018/09/vancouver-aerial-sunset-holidays1920x1080.jpg</item>
+        <item>https://flyeia.com/wp-content/uploads/Montreal.jpg</item>
+        <item>https://static.independent.co.uk/s3fs-public/thumbnails/image/2016/09/15/14/panoramic-view-of-downtown-ottawa-with-parliament-hill-016-credit-ottawa-tourism.jpg</item>
+    </string-array>
+
+    <string name="celsius">Celsius</string>
+    <string name="fahrenheit">Fahrenheit</string>
+    <string name="temperature">"Temperature: "</string>
+    <string name="lon">"Lon: "</string>
+    <string name="latitude">"Lat: "</string>
+    <string name="country">"Country: "</string>
+    <string name="humidity">"Humidity: "</string>
+    <string name="city">"City: "</string>
+    <string name="description">"Desc: "</string>
+
+    <string name="latitude1">Lat: %1$.4f</string>
+    <string name="lon2">Lon: %1$.4f</string>
+    <string name="country1">Country: %1$s</string>
+    <string name="humidity1">Humidity: %1$d %2$s</string>
+    <string name="temperature1">Temperature: %1$.2f°C</string>
+    <string name="description1">Desc: %1$s</string>
+    <string name="percentage">%</string>
+    <string name="name_id">Chi Phuc Nguyen N01651670</string>
+    <string name="download_image">Download Image</string>
+    <string name="todo">TODO</string>
+    <string-array name="city_names">
+        <item>Toronto</item>
+        <item>New York</item>
+        <item>London</item>
+        <item>Tokyo</item>
+        <item>Sydney</item>
+    </string-array>
+    <string-array name="video_descriptions">
+        <item>Murder Drones Episode 1</item>
+        <item>Murder Drones Episode 6</item>
+        <item>Murder Drones Episode 8</item>
+    </string-array>
+
+    <string-array name="video_urls">
+        <item>https://www.youtube.com/embed/mImFz8mkaHo</item>
+        <item>https://www.youtube.com/embed/U7i6fi3z9Nk</item>
+        <item>https://www.youtube.com/embed/caR9ouipm8o</item>
+    </string-array>
+    <string name="selected_city">City: %1$s</string>
+    <string name="please_select_a_valid_city">Please select a valid city.</string>
+    <string name="no_city_selected">No City Selected</string>
+    <string name="link">https://api.openweathermap.org/data/2.5/weather?lat=</string>
+    <string name="lon1"><![CDATA[&lon=]]></string>
+    <string name="appid"><![CDATA[&appid=]]></string>
+    <string name="units"><![CDATA[&units=]]></string>
+    <string name="error_parsing_data">Error parsing data</string>
+    <string name="temperature_1f_s">Temperature: %.1f %s</string>
+    <string name="error_parsing_weather_data">Error parsing weather data</string>
+    <string name="error_downloading_image">"Error downloading image: "</string>
+    <string name="please_select_a_valid_image">Please select a valid image.</string>
+    <string name="select_image">Select Image</string>
+    <string name="error">"Error: "</string>
+    <string name="celsius1">metric</string>
+    <string name="fahrenheit1">imperial</string>
+    <string name="coord">coord</string>
+    <string name="sys">sys</string>
+    <string name="main">main</string>
+    <string name="weather">weather</string>
+    <string name="lat1">lat</string>
+    <string name="lon3">lon</string>
+    <string name="country2">country</string>
+    <string name="humidity2">humidity</string>
+    <string name="temp">temp</string>
+    <string name="description2">description</string>
+    <string name="c">°C</string>
+    <string name="f">℉</string>
+    <string name="location">LOCATION</string>
+    <string name="video_title">Video Title</string>
+    <string name="h_tran">H.Tran</string>
+    <string name="Tran">Tran</string>
+    <string name="N01613506">N01613506</string>
+    <string name="htt">HTT</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="enter_course_name">Enter course Name</string>
+    <string name="enter_course_description">Enter course Description</string>
+    <string name="delete">Delete</string>
+    <string name="add">Add</string>
+    <string name="HTTH">HTTH</string>
+    <string name="notifications_for_location_updates">Notifications for location updates</string>
+    <string name="location_updates">Location Updates</string>
+    <string name="ad_success">Hoang Tran Tran - Ad Success</string>
+    <string name="ad_fail">"Hoang Tran Tran - Ad Fail: "</string>
+    <string name="clicks">"Hoang Tran Tran - Clicks: "</string>
+    <string name="location_permission_denied">Location Permission Denied</string>
+    <string name="notification_permission_denied">Notification Permission Denied</string>
+    <string name="location_not_available">Location not available</string>
+    <string name="latitude4">"Latitude: "</string>
+    <string name="longitude4">", Longitude: "</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="error1">"Error: "</string>
+    <string name="full_name">Hoang Tran Tran</string>
+    <string name="location1">"Location: "</string>
+    <string name="comma">", "</string>
+    <string name="package1">package:</string>
+    <string name="contacts">Contacts</string>
+    <string name="course_name">Course Name</string>
+    <string name="course_description">Course Description</string>
+    <string name="courses">courses</string>
+    <string name="course_added_successfully">Course added successfully.</string>
+    <string name="failed_to_add_course">Failed to add course.</string>
+    <string name="failed_to_generate_id">Failed to generate id</string>
+    <string name="no_data_to_delete">No data to delete</string>
+    <string name="data_deleted">Data deleted</string>
+    <string name="failed_to_delete_data">Failed to delete data.</string>
+    <string name="invalid_position">Invalid position</string>
+    <string name="record_deleted_successfully">Record deleted successfully.</string>
+    <string name="failed_to_delete_record">Failed to delete record.</string>
+    <string name="course_id_is_null">Course ID is null</string>
+    <string name="failed_to_load_data">Failed to load data.</string>
+    <string name="field_cannot_be_empty">Field cannot be empty.</string>
+    <string name="invalid_course_name_format">Invalid course name format.</string>
+    <string name="content_contacts_people">content://contacts/people/</string>
 </resources>
