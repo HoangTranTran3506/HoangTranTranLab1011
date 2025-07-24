@@ -54,7 +54,8 @@ public class Hoa1ngFragment extends Fragment { private Spinner spinner;
                 progressBar.setVisibility(View.VISIBLE);
                 imageView.setVisibility(View.GONE);
 
-                Picasso.get().load(url).into(imageView, new com.squareup.picasso.Callback() {
+                Picasso.get().load(url)
+                        .into(imageView, new com.squareup.picasso.Callback() {
                     @Override
                     public void onSuccess() {
                         progressBar.postDelayed(() -> {

@@ -30,7 +30,6 @@ public class Tr2anFragment extends Fragment { private TextView textViewCity, tex
     private SharedPreferences sharedPreferences;
     private static final String PREFS_NAME = "WeatherPrefs";
     private static final String UNIT_KEY = "unit_preference";
-    private static final String API_KEY = "fa24a02e46917d0f953962920d1f6600";
     private final double[][] cityCoordinates = {
             {43.777702, -79.233238},  // Toronto
             {40.712776, -74.005974},  // New York
@@ -121,7 +120,7 @@ public class Tr2anFragment extends Fragment { private TextView textViewCity, tex
 
     private void fetchWeatherData(double lat, double lon) {
         String unit = sharedPreferences.getString(UNIT_KEY, getString(R.string.celsius1));
-        String url = getString(R.string.link) + lat + getString(R.string.lon1) + lon + getString(R.string.appid) + API_KEY + getString(R.string.units) + unit;
+        String url = getString(R.string.link) + lat + getString(R.string.lon1) + lon + getString(R.string.appid) + getString(R.string.API_KEY) + getString(R.string.units) + unit;
 
         RequestQueue queue = Volley.newRequestQueue(requireContext());
         JsonObjectRequest request = new JsonObjectRequest(Request.Method.GET, url, null,
