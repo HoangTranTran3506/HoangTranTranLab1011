@@ -54,7 +54,7 @@
     </string-array>
 
     <string-array name="video_urls">
-        <item>https://youtu.be/Ss56EcAp8JU?list=RDSs56EcAp8JU</item>
+        <item>https://youtube.com/embed/Ss56EcAp8JU?list=RDSs56EcAp8JU</item>
         <item>https://youtu.be/Z7tiB0xMrZg?list=RDSs56EcAp8JU</item>
         <item>https://youtu.be/EvPEeSBfB3E?list=RDSs56EcAp8JU</item>
     </string-array>
