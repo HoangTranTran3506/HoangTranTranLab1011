@@ -1,9 +1,13 @@
 // Hoang Tran Tran - N01613506
 package hoangtran.tran.n01613506.ht;
 
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.view.Menu;
+import android.view.MenuItem;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.splashscreen.SplashScreen;
@@ -68,4 +72,19 @@ public class TranActivity1011 extends AppCompatActivity {
                 }
                 return true;
             };
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.main_menu, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        if (item.getItemId() == R.id.action_contacts) {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.content_contacts_people)));
+            startActivity(intent);
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
+    }
 }

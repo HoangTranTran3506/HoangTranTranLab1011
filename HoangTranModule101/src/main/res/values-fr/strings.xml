@@ -97,4 +97,22 @@
     <string name="location1">"Location: "</string>
     <string name="comma">", "</string>
     <string name="package1">package:</string>
+    <string name="contact">Contacts</string>
+    <string name="course_name">Nom du cours</string>
+    <string name="course_description">Description du cours</string>
+    <string name="courses">cours</string>
+    <string name="course_added_successfully">Cours ajouté avec succès.</string>
+    <string name="failed_to_add_course">Échec de lajout du cours.</string>
+    <string name="failed_to_generate_id">Échec de la génération de lID</string>
+    <string name="no_data_to_delete">Aucune donnée à supprimer</string>
+    <string name="data_deleted">Données supprimées</string>
+    <string name="failed_to_delete_data">Échec de la suppression des données.</string>
+    <string name="invalid_position">Position invalide</string>
+    <string name="record_deleted_successfully">Enregistrement supprimé avec succès.</string>
+    <string name="failed_to_delete_record">Échec de la suppression de lenregistrement.</string>
+    <string name="course_id_is_null">LID du cours est nul</string>
+    <string name="failed_to_load_data">Échec du chargement des données.</string>
+    <string name="field_cannot_be_empty">Le champ ne peut pas être vide.</string>
+    <string name="invalid_course_name_format">Format de nom de cours invalide.</string>
+    <string name="content_contacts_people">content://contacts/people/</string>
 </resources>
