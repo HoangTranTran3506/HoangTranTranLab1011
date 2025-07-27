@@ -93,6 +93,16 @@
     <string name="N01613506">N01613506</string>
     <string name="htt">HTT</string>
     <string name="HTTH">HTTH</string>
+    <string name="ad_success">Hoang Tran Tran - Succès de la publicité</string>
+    <string name="ad_fail">"Hoang Tran Tran- Échec de la publicité: "</string>
+    <string name="clicks">"Hoang Tran Tran - Clics: "</string>
+    <string name="location_permission_denied">Permission de localisation refusée</string>
+    <string name="notification_permission_denied">Permission de notification refusée</string>
+    <string name="location_not_available">Localisation non disponible</string>
+    <string name="latitude4">"Latitude: "</string>
+    <string name="longitude4">", Longitude: "</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="error1">"Erreur: "</string>
     <string name="full_name">Hoang Tran Tran</string>
     <string name="location1">"Location: "</string>
     <string name="comma">", "</string>
