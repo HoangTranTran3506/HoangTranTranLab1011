@@ -51,62 +51,26 @@ public class ht4tFragment extends Fragment {
     }
 
     private void setupAdBanner() {
-        MobileAds.initialize(requireContext(), initializationStatus -> {
-            // Ads SDK initialized, now load the ad
-            AdRequest adRequest = new AdRequest.Builder().build();
-            adView.loadAd(adRequest);
-        });
-
+        AdRequest adRequest = new AdRequest.Builder().build();
+        adView.loadAd(adRequest);
         adView.setAdListener(new AdListener() {
             @Override
             public void onAdLoaded() {
-                // Ad loaded callback
-                Toast.makeText(getContext(), "Ad loaded successfully", Toast.LENGTH_SHORT).show();
+                Toast.makeText(getContext(), R.string.ad_success, Toast.LENGTH_LONG).show();
             }
 
             @Override
-            public void onAdFailedToLoad(@NonNull LoadAdError loadAdError) {
-                // Ad failed to load callback
-                Toast.makeText(getContext(),
-                        "Ad failed to load: " + loadAdError.getMessage(),
-                        Toast.LENGTH_SHORT).show();
+            public void onAdFailedToLoad(@NonNull LoadAdError adError) {
+                Toast.makeText(getContext(), getString(R.string.ad_fail) + adError.getMessage(), Toast.LENGTH_LONG).show();
             }
 
             @Override
             public void onAdOpened() {
-                // Track ad clicks
                 adClickCounter++;
-                Toast.makeText(getContext(),
-                        "Ad clicked " + adClickCounter + " times",
-                        Toast.LENGTH_SHORT).show();
+                Toast.makeText(getContext(), getString(R.string.clicks) + adClickCounter, Toast.LENGTH_LONG).show();
             }
         });
     }
-
-    @Override
-    public void onResume() {
-        super.onResume();
-        if (adView != null) {
-            adView.resume();
-        }
-    }
-
-    @Override
-    public void onPause() {
-        if (adView != null) {
-            adView.pause();
-        }
-        super.onPause();
-    }
-
-    @Override
-    public void onDestroy() {
-        if (adView != null) {
-            adView.destroy();
-        }
-        super.onDestroy();
-    }
-
 
     private void checkLocationPermission() {
         if (ActivityCompat.checkSelfPermission(requireContext(), Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) {

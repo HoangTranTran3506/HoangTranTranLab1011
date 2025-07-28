@@ -11,7 +11,7 @@ import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
 
 public class NotificationHelper {
-    private static final String CHANNEL_ID = "Chi_Location_Channel";
+    private static final String CHANNEL_ID = "Hoang_Location_Channel";
 
     @RequiresPermission(Manifest.permission.POST_NOTIFICATIONS)
     public static void showNotification(Context context, String title, String message) {
