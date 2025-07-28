@@ -62,7 +62,7 @@
     <string name="please_select_a_valid_city">Veuillez sélectionner une ville valide.</string>
     <string name="no_city_selected">Aucune ville sélectionnée</string>
     <string name="link">https://api.openweathermap.org/data/2.5/weather?lat=</string>
-    <string name="API_KEY">960dbaa936b146851ab9006e2fbf9dda</string>
+    <string name="API_KEY">fa24a02e46917d0f953962920d1f6600</string>
     <string name="lon1"><![CDATA[&lon=]]></string>
     <string name="appid"><![CDATA[&appid=]]></string>
     <string name="units"><![CDATA[&units=]]></string>
@@ -93,6 +93,8 @@
     <string name="N01613506">N01613506</string>
     <string name="htt">HTT</string>
     <string name="HTTH">HTTH</string>
+    <string name="notifications_for_location_updates">Notifications for location updates</string>
+    <string name="location_updates">Location Updates</string>
     <string name="ad_success">Hoang Tran Tran - Succès de la publicité</string>
     <string name="ad_fail">"Hoang Tran Tran- Échec de la publicité: "</string>
     <string name="clicks">"Hoang Tran Tran - Clics: "</string>
@@ -111,6 +113,10 @@
     <string name="course_name">Nom du cours</string>
     <string name="course_description">Description du cours</string>
     <string name="courses">cours</string>
+    <string name="enter_course_name">Entrez le nom du cours</string>
+    <string name="enter_course_description">Entrez la description du cours</string>
+    <string name="add">AJOUTER</string>
+    <string name="delete">SUPPRIMER</string>
     <string name="course_added_successfully">Cours ajouté avec succès.</string>
     <string name="failed_to_add_course">Échec de lajout du cours.</string>
     <string name="failed_to_generate_id">Échec de la génération de lID</string>

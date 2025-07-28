@@ -62,7 +62,7 @@
     <string name="please_select_a_valid_city">Please select a valid city.</string>
     <string name="no_city_selected">No City Selected</string>
     <string name="link">https://api.openweathermap.org/data/2.5/weather?lat=</string>
-    <string name="API_KEY">960dbaa936b146851ab9006e2fbf9dda</string>
+    <string name="API_KEY">fa24a02e46917d0f953962920d1f6600</string>
     <string name="lon1"><![CDATA[&lon=]]></string>
     <string name="appid"><![CDATA[&appid=]]></string>
     <string name="units"><![CDATA[&units=]]></string>
@@ -114,6 +114,10 @@
     <string name="course_name">Course Name</string>
     <string name="course_description">Course Description</string>
     <string name="courses">courses</string>
+    <string name="enter_course_name">Enter Course Name</string>
+    <string name="enter_course_description">Enter Course Description</string>
+    <string name="add">ADD</string>
+    <string name="delete">DELETE</string>
     <string name="course_added_successfully">Course added successfully.</string>
     <string name="failed_to_add_course">Failed to add course.</string>
     <string name="failed_to_generate_id">Failed to generate id</string>
