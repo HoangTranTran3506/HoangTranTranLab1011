@@ -108,8 +108,14 @@ public class ht4tFragment extends Fragment {
             });
 
 
-    @SuppressLint("MissingPermission")
     private void getLastLocation() {
+        if (ActivityCompat.checkSelfPermission(requireContext(), Manifest.permission.ACCESS_FINE_LOCATION)
+                != PackageManager.PERMISSION_GRANTED) {
+            // Handle case where permission was revoked after being granted
+            requestLocationPermissionLauncher.launch(Manifest.permission.ACCESS_FINE_LOCATION);
+            return;
+        }
+
         fusedLocationClient.getLastLocation().addOnSuccessListener(requireActivity(), location -> {
             if (location != null) {
                 showLocationSnackbar(location.getLatitude(), location.getLongitude());
