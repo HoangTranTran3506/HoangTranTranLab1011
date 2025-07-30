@@ -1,12 +1,12 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="400dp"
-    android:height="400dp"
-    android:viewportWidth="400"
-    android:viewportHeight="400">
+    android:width="350dp"
+    android:height="350dp"
+    android:viewportWidth="350"
+    android:viewportHeight="350">
   <group
       android:name="animationGroup"
-      android:pivotX="720"
-      android:pivotY="720">
+      android:pivotX="54"
+      android:pivotY="54">
   <path
       android:pathData="M0,0C132,0 264,0 400,0C400,132 400,264 400,400C268,400 136,400 0,400C0,268 0,136 0,0Z"
       android:fillColor="#FDFDFD"/>
