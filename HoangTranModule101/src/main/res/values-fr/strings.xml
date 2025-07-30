@@ -132,5 +132,7 @@
     <string name="invalid_course_name_format">Format de nom de cours invalide.</string>
     <string name="content_contacts_people">content://contacts/people/</string>
     <string name="full_name_location">Hoang Tran Location Determined</string>
+    <string name="contact_permission_denied">Permission denied - cannot access contacts</string>
+    <string name="count">Number of contacts:</string>
 
 </resources>

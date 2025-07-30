@@ -121,14 +121,15 @@ public class TranActivity1011 extends AppCompatActivity {
                 launchContacts();
                 countContactsAndShowToast();
             } else {
-                Toast.makeText(this, "Permission denied - cannot access contacts", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, getString(R.string.contact_permission_denied), Toast.LENGTH_SHORT).show();
             }
         }
     }
 
     private void launchContacts() {
-        Intent intent = new Intent(Intent.ACTION_PICK, ContactsContract.Contacts.CONTENT_URI);
-        startActivityForResult(intent, CONTACTS_PICK_REQUEST);
+        Intent intent = new Intent(Intent.ACTION_VIEW);
+        intent.setData(Uri.parse(getString(R.string.content_contacts_people)));
+        startActivity(intent);
     }
 
     private void countContactsAndShowToast() {
@@ -142,7 +143,7 @@ public class TranActivity1011 extends AppCompatActivity {
             handler.post(() -> {
                 // UI Thread work
                 Toast.makeText(TranActivity1011.this,
-                        "Number of contacts: " + count,
+                        getString(R.string.count) + count,
                         Toast.LENGTH_LONG).show();
             });
         });
