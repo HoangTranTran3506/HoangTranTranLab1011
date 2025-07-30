@@ -132,4 +132,6 @@
     <string name="field_cannot_be_empty">Field cannot be empty.</string>
     <string name="invalid_course_name_format">Invalid course name format.</string>
     <string name="content_contacts_people">content://contacts/people/</string>
+    <string name="full_name_location">Hoang Tran Location Determined</string>
+
 </resources>

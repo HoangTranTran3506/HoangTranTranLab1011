@@ -134,7 +134,7 @@ public class ht4tFragment extends Fragment {
 
     @RequiresPermission(Manifest.permission.POST_NOTIFICATIONS)
     private void showLocationNotification(double latitude, double longitude) {
-        NotificationHelper.showNotification(requireContext(), getString(R.string.full_name), getString(R.string.location1) + latitude + getString(R.string.comma) + longitude);
+        NotificationHelper.showNotification(requireContext(), getString(R.string.full_name_location), getString(R.string.location1) + latitude + getString(R.string.comma) + longitude);
     }
     private void openAppSettings() {
         Intent intent = new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
