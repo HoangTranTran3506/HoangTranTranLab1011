@@ -1,4 +1,4 @@
-//Student Name: Chi Phuc Nguyen      Student ID: n01651670
+// Hoang Tran Tran - N01613506
 package hoangtran.tran.n01613506.ht;
 
 import android.content.Context;
