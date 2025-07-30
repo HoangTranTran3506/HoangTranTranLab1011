@@ -54,9 +54,9 @@
     </string-array>
 
     <string-array name="video_urls">
-        <item>https://youtu.be/Ss56EcAp8JU?list=RDSs56EcAp8JU</item>
-        <item>https://youtu.be/Z7tiB0xMrZg?list=RDSs56EcAp8JU</item>
-        <item>https://youtu.be/EvPEeSBfB3E?list=RDSs56EcAp8JU</item>
+        <item>https://youtube.com/embed/Ss56EcAp8JU?list=RDSs56EcAp8JU</item>
+        <item>https://www.youtube.com/embed/T4vExANmzGA?list=RDMF0gYlWRyCs</item>
+        <item>https://www.youtube.com/embed/QTULiXpMgLk?list=RDMF0gYlWRyCs</item>
     </string-array>
     <string name="selected_city">Ville: %1$s</string>
     <string name="please_select_a_valid_city">Veuillez sélectionner une ville valide.</string>
