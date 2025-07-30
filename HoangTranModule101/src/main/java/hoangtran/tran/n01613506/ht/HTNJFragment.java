@@ -42,6 +42,7 @@ public class HTNJFragment extends Fragment {
         Button deleteBtn = view.findViewById(R.id.hoa_idBtnDelete);
         RecyclerView courseRV = view.findViewById(R.id.hoa_idRVCourses);
 
+
         courseModalArrayList = new ArrayList<>();
         adapter = new CourseAdapter(courseModalArrayList, getActivity());
         courseRV.setLayoutManager(new LinearLayoutManager(getActivity()));
@@ -49,10 +50,11 @@ public class HTNJFragment extends Fragment {
 
         databaseReference = FirebaseDatabase.getInstance().getReference(getString(R.string.courses));
 
+        loadDataFromFirebase();
+
         courseNameEdt.addTextChangedListener(new TextWatcher() {
             @Override
-            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
-            }
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
 
             @Override
             public void onTextChanged(CharSequence s, int start, int before, int count) {
@@ -67,8 +69,7 @@ public class HTNJFragment extends Fragment {
             }
 
             @Override
-            public void afterTextChanged(Editable s) {
-            }
+            public void afterTextChanged(Editable s) {}
         });
 
         addBtn.setOnClickListener(v -> {
@@ -123,6 +124,80 @@ public class HTNJFragment extends Fragment {
                 }
             });
         });
+
+        adapter.setOnItemLongClickListener(position -> {
+//            if (position < 0 || position >= courseModalArrayList.size()) {
+//                Toast.makeText(getActivity(), R.string.invalid_position, Toast.LENGTH_SHORT).show();
+//                return;
+//            }
+
+            CourseModal selectedCourse = courseModalArrayList.get(position);
+            String courseId = selectedCourse.getId();
+
+            if (courseId != null) {
+                databaseReference.child(courseId).removeValue().addOnCompleteListener(task -> {
+                    if (task.isSuccessful()) {
+                        if (position < courseModalArrayList.size()) {
+                            courseModalArrayList.remove(position);
+                            adapter.notifyItemRemoved(position);
+                        }
+                        Toast.makeText(getActivity(), R.string.record_deleted_successfully, Toast.LENGTH_SHORT).show();
+                    } else {
+                        Toast.makeText(getActivity(), R.string.failed_to_delete_record, Toast.LENGTH_SHORT).show();
+                    }
+                });
+            } else {
+                Toast.makeText(getActivity(), R.string.course_id_is_null, Toast.LENGTH_SHORT).show();
+            }
+        });
+
+
         return view;
+    }
+
+    private void loadDataFromFirebase() {
+        databaseReference.addChildEventListener(new ChildEventListener() {
+            @Override
+            public void onChildAdded(@NonNull DataSnapshot snapshot, @Nullable String previousChildName) {
+                CourseModal course = snapshot.getValue(CourseModal.class);
+                if (course != null) {
+                    courseModalArrayList.add(course);
+                    adapter.notifyItemInserted(courseModalArrayList.size() - 1);
+                }
+            }
+
+            @Override
+            public void onChildChanged(@NonNull DataSnapshot snapshot, @Nullable String previousChildName) {
+                CourseModal updatedCourse = snapshot.getValue(CourseModal.class);
+                if (updatedCourse != null) {
+                    for (int i = 0; i < courseModalArrayList.size(); i++) {
+                        if (courseModalArrayList.get(i).getId().equals(updatedCourse.getId())) {
+                            courseModalArrayList.set(i, updatedCourse);
+                            adapter.notifyItemChanged(i);
+                            break;
+                        }
+                    }
+                }
+            }
+
+            @Override
+            public void onChildRemoved(@NonNull DataSnapshot snapshot) {
+                String courseId = snapshot.getKey();
+                for (int i = 0; i < courseModalArrayList.size(); i++) {
+                    if (courseModalArrayList.get(i).getId().equals(courseId)) {
+                        courseModalArrayList.remove(i);
+                        adapter.notifyItemRemoved(i);
+                        break;
+                    }
+                }
+            }
+            @Override
+            public void onChildMoved(@NonNull DataSnapshot snapshot, @Nullable String previousChildName) {}
+
+            @Override
+            public void onCancelled(@NonNull DatabaseError error) {
+                Toast.makeText(getActivity(), getString(R.string.failed_to_load_data) + " " + error.getMessage(), Toast.LENGTH_SHORT).show();
+            }
+        });
     }
 }
